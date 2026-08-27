@@ -6,8 +6,8 @@ const config = {
   tagline: 'Proven workflows, settings, and technical procedures for the Fleet.',
   favicon: 'img/favicon.ico',
 
-  url: 'https://felixvexley-dev.github.io',
-  baseUrl: '/fleet-operations-manual/',
+  url: 'https://fleet-operations-manual.pages.dev', // Default Cloudflare Pages URL
+  baseUrl: '/',
   organizationName: 'felixvexley-dev', // Usually your GitHub org/user name.
   projectName: 'fleet-operations-manual', // Usually your repo name.
   trailingSlash: false,
